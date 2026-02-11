@@ -1,0 +1,10 @@
+variable "vpc-cidr_block" {}
+variable "vpc-name" {}
+variable "igwname" {}
+variable "environment" {}
+variable "subnet1" {}
+variable "subnet-cidr" {}
+variable "ami" {}
+variable "instancetype" {}
+variable "keyname" {}
+variable "ec2name" {}
